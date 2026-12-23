@@ -231,7 +231,7 @@ header .navbar-expand-lg .navbar-nav .nav-item:last-child {
 }
 
 .hero_phones {
-  min-height: 520px;
+  min-height: 700px;
 }
 
 .banner_section .hero_bg {
@@ -261,15 +261,15 @@ header .navbar-expand-lg .navbar-nav .nav-item:last-child {
 }
 
 .phone_lg {
-  width: min(360px, 78vw);
+  width: min(300px, 72vw);
 }
 
 .phone_md {
-  width: min(300px, 62vw);
+  width: min(270px, 58vw);
 }
 
 .phone_sm {
-  width: min(240px, 46vw);
+  width: min(220px, 44vw);
 }
 
 @media (max-width: 991px) {
@@ -283,21 +283,22 @@ header .navbar-expand-lg .navbar-nav .nav-item:last-child {
 .phone_frame {
   position: relative;
   display: inline-block;
-  background: transparent;
-  padding: 0;
-  border-radius: 0;
-  box-shadow: none;
+  background: #111114;
+  padding: 8px;
+  border-radius: 36px;
+  box-shadow: 0 22px 44px rgba(0, 0, 0, 0.28);
   line-height: 0;
+  overflow: hidden;
 }
 
 .phone_frame img {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 0;
-  background: transparent !important;
+  border-radius: 28px;
+  background: #fff !important;
   opacity: 1 !important;
-  filter: drop-shadow(0 24px 32px rgba(0, 0, 0, 0.55));
+  filter: none;
 }
 
 .phone_float {
@@ -323,15 +324,15 @@ header .navbar-expand-lg .navbar-nav .nav-item:last-child {
 }
 
 .phone_sm {
-  width: min(220px, 42vw);
+  width: min(210px, 42vw);
 }
 
 .phone_md {
-  width: min(280px, 58vw);
+  width: min(260px, 56vw);
 }
 
 .phone_lg {
-  width: min(320px, 72vw);
+  width: min(290px, 70vw);
 }
 
 @keyframes push-float {
@@ -341,7 +342,7 @@ header .navbar-expand-lg .navbar-nav .nav-item:last-child {
 
 .hero_phones {
   position: relative;
-  min-height: 520px;
+  min-height: 700px;
   display: flex;
   align-items: center;
   justify-content: center;

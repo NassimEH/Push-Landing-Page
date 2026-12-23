@@ -1,6 +1,6 @@
 # Push — Landing page
 
-Site statique (landing + pages légales) pour l’App Store, basé sur le même template que **Stack**.
+Site statique (landing + pages légales) pour Push : entraînement, nutrition, activité et social. Template visuel hérité de **Stack**.
 
 ## Contenu
 
@@ -19,6 +19,7 @@ Site statique (landing + pages légales) pour l’App Store, basé sur le même 
 2. Quand l’app est sur les stores, remplace les badges « Bientôt » dans `index.html` par les vrais liens.
 3. Déploie ce dossier en HTTPS.
 4. Déploie ce dossier en HTTPS (Vercel / Cloudflare Pages / Netlify).
-5. Dans l’app mobile : `EXPO_PUBLIC_LEGAL_ORIGIN=https://ton-domaine` (sans slash final).
+5. Site en prod : `https://push.nassimelh.me`  
+   Dans l’app mobile : `EXPO_PUBLIC_LEGAL_ORIGIN=https://push.nassimelh.me` (sans slash final).
 
 Voir aussi `Push - Application mobile/Bulk-App/PUBLISH.md`.
