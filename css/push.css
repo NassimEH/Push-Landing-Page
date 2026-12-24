@@ -15,6 +15,18 @@
 }
 /* Push landing overrides (Stack template) */
 
+/* AOS leaves sections at opacity 0 until they animate. If that never happens,
+   everything under “Pourquoi Push” looks empty. Keep the content visible. */
+[data-aos] {
+  opacity: 1 !important;
+  transform: none !important;
+  pointer-events: auto !important;
+}
+
+#preloader.is-done {
+  display: none !important;
+}
+
 .navbar-brand {
   font-family: "Lexend", sans-serif;
   font-weight: 700;

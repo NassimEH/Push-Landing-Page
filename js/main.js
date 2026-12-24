@@ -6,13 +6,23 @@ $('.drp_btn').click(function () {
 // Preloader JS
 
 function preloader_fade() {
-  $("#preloader").fadeOut('slow');
+  $("#preloader").fadeOut('slow', function () {
+    this.classList.add('is-done');
+  });
 }
 
 $(document).ready(function () {
   window.setTimeout("preloader_fade();", 500); //call fade in .5 seconds
 }
 )
+
+window.setTimeout(function () {
+  var preloader = document.getElementById('preloader');
+  if (preloader) {
+    preloader.style.display = 'none';
+    preloader.classList.add('is-done');
+  }
+}, 2000);
 
 
 // All Slider Js
@@ -454,5 +464,14 @@ $(document).ready(function () {
 
 // INITIALIZE AOS
 
-AOS.init();
+AOS.init({
+  once: true,
+  disableMutationObserver: false
+});
+
+window.setTimeout(function () {
+  document.querySelectorAll('[data-aos]').forEach(function (el) {
+    el.classList.add('aos-animate');
+  });
+}, 1200);
 
